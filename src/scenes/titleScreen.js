@@ -43,7 +43,7 @@ class titleScreen extends Phaser.Scene {
 		creditsText_1.dropShadowY = 5;
 
 		// madeByText
-		const madeByText = this.add.bitmapText(640, 568, "smallPixel7", "Made with\nPhaser 3 + Phaser Editor 2D");
+		const madeByText = this.add.bitmapText(640, 568, "smallPixel7", "Made with Phaser 3 + Phaser Editor 2D");
 		madeByText.setOrigin(0.5, 0.5);
 		madeByText.text = "Made with\nPhaser 3 + Phaser Editor 2D";
 		madeByText.fontSize = 32;
@@ -53,9 +53,9 @@ class titleScreen extends Phaser.Scene {
 		madeByText.dropShadowY = 5;
 
 		// creditsText
-		const creditsText = this.add.bitmapText(640, 648, "smallPixel7", "Game By : Taylor Moon + Tembani Mdaya");
+		const creditsText = this.add.bitmapText(640, 648, "smallPixel7", "Game By : Taylor Moon + tj3k");
 		creditsText.setOrigin(0.5, 0.5);
-		creditsText.text = "Game By : Taylor Moon + Tembani Mdaya";
+		creditsText.text = "Game By : Taylor Moon + tj3k";
 		creditsText.fontSize = 32;
 		creditsText.align = 1;
 		creditsText.letterSpacing = 1;
@@ -66,6 +66,8 @@ class titleScreen extends Phaser.Scene {
 		const clickToPlay = this.add.sprite(640, 456, "clickToPlay");
 		clickToPlay.scaleX = 3;
 		clickToPlay.scaleY = 3;
+		clickToPlay.dropShadowX = 5;
+		clickToPlay.dropShadowY = 5;
 
 		// cursor
 		const cursor = this.add.sprite(-48, -48, "Cursor");
