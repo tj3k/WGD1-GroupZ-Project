@@ -52,9 +52,9 @@ class titleScreen extends Phaser.Scene {
 		madeByText.dropShadowY = 5;
 
 		// creditsText
-		const creditsText = this.add.bitmapText(640, 648, "smallPixel7", "Game By : Taylor Moon + Tembani Mdaya");
+		const creditsText = this.add.bitmapText(640, 648, "smallPixel7", "Game By : Taylor Moon + tj3k");
 		creditsText.setOrigin(0.5, 0.5);
-		creditsText.text = "Game By : Taylor Moon + Tembani Mdaya";
+		creditsText.text = "Game By : Taylor Moon + tj3k";
 		creditsText.fontSize = 32;
 		creditsText.align = 1;
 		creditsText.letterSpacing = 1;
